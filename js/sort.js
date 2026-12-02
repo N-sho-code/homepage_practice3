@@ -3,5 +3,7 @@ const sortPrice = document.getElementById('sortPrice');
 
 sortPrice.addEventListener('change',()=>{
     //メニュー取得
-    const sections = 
+    const sections = document.querySelectorAll('section');
+
+    sections.forEach(sections)
 })
