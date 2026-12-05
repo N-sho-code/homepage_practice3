@@ -7,6 +7,11 @@ sortPrice.addEventListener('change',()=>{
 
     sections.forEach(section =>{
         //メニュー一覧を取得
-        const items = Array.from(section.querySelectorAll)
+        const items = Array.from(section.querySelectorAll);
+        section.forEach(section=>{
+            //メニュー一覧を取得
+            const items = Array.from(section.querySelectorAll('.menu-item'));
+        })
+
     });
 })
