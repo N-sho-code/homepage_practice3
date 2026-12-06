@@ -17,7 +17,9 @@ sortPrice.addEventListener('change', () => {
             if (sortPrice.value === 'desc') {
                 return PriceA - PriceB;
             }
-        })
-    })
+            return 0;
+        });
+        //並び変えた順番でHTMLに戻す
+        items.forEach(item=>section.appendChild(item));
+    });
 });
-})
