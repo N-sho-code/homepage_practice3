@@ -28,15 +28,18 @@
         </nav>
     </header>
     <!-- ヘッター ここまで-->
+    
     <!-- メイン -->
     <main>
         <h2>問い合わせ</h2>
         <form action="#" method="post">
-            <select name="kind">
-                <option value="Job_Requests">お仕事の依頼</option>
-                <option value="Request_information">資料請求</option>
-                <option value="others">その他のお問い合わせ</option>
-            </select>
+            <div>
+                <select name="kind">
+                    <option value="Job_Requests">お仕事の依頼</option>
+                    <option value="Request_information">資料請求</option>
+                    <option value="others">その他のお問い合わせ</option>
+                </select>
+                <span id="KindError"></span>
             </div>
             <div>
                 このサイトを知っていましたか？<br>
@@ -70,6 +73,7 @@
     </footer>
     <!-- フッターここまで -->
     <script src="js/script.js"></script>
+    <script src="js/InputError.js"></script>
 </body>
 
 </html>
