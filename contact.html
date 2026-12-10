@@ -35,13 +35,14 @@
         <form action="#" method="post">
             <div>
                 <select name="kind">
+                    <option value="" selected>選択してください</option>
                     <option value="Job_Requests">お仕事の依頼</option>
                     <option value="Request_information">資料請求</option>
                     <option value="others">その他のお問い合わせ</option>
                 </select>
                 <span id="KindError"></span>
             </div>
-            <div>
+            <div name="">
                 このサイトを知っていましたか？<br>
                 <input type="radio" name="first" value="yes" checked>はい
                 <input type="radio" name="first" value="no">いいえ
@@ -50,6 +51,8 @@
                 このサイトを知ったきっかけは？(はいの方のみ)<br>
                 <input type="checkbox" name="how" value="froends">知り合いの紹介で
                 <input type="checkbox" name="how" value="etc">その他
+                <br>
+                <span id="HowError"></span>
             </div>
             <div>
                 お問い合わせの件名<br>
