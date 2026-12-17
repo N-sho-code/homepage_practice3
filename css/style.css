@@ -24,6 +24,7 @@ header.header nav.menu a:hover {
 footer {
     background-color: #e8d5b5;
 }
+
 /*水平に並べる*/
 .box {
     display: flex;
@@ -32,4 +33,30 @@ footer {
 .box div {
     width: 90%;
     margin: 5px;
+}
+
+/* メニュー (menu.html) のスタイル */
+.menu-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+}
+/* ニュースの余白と区切り線 */
+.news-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #e0d1b1;
+    align-items: center;
+}
+
+/* ソート中はカテゴリー見出しを非表示 */
+#menuList.is-sorted .menu-category {
+    display: none;
+}
+
+.light-box{
+    position: fixed;
+    max-width: 768px;
 }
