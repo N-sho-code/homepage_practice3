@@ -44,6 +44,7 @@ footer {
     padding: 1rem;
     border-radius: 8px;
 }
+
 /* ニュースの余白と区切り線 */
 .news-item {
     padding: 20px 0;
@@ -55,11 +56,12 @@ footer {
 #menuList.is-sorted .menu-category {
     display: none;
 }
+
 /* ポップオーバー */
-.light-box{
+.light-box {
     position: fixed;
     max-width: 768px;
-    max-height: calc(100%-16pc*2);
+    max-height: calc(100%-16px*2);
     inset: 0;
     margin: auto;
     background-color: #fff;
