@@ -66,4 +66,9 @@ footer {
     margin: auto;
     background-color: #fff;
     padding: 16px;
+    overflow: auto;
+}
+/* ポップオーバー 閉じる*/
+.light-box_button{
+
 }
