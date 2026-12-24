@@ -71,8 +71,15 @@ footer {
 /* ポップオーバー 閉じる*/
 .light-box_button{
     cursor: pointer;
+    /* 内側に揃える */
     display: block;
     width: fit-content;
     margin-inline: auto;
     margin-top: 16px;
+    padding: 6px 32px;
+    text-align: center;
+    font-size: 16px;
+    background: #fff;
+    color: #333;
+    
 }
