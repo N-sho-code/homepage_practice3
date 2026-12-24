@@ -70,5 +70,9 @@ footer {
 }
 /* ポップオーバー 閉じる*/
 .light-box_button{
-
+    cursor: pointer;
+    display: block;
+    width: fit-content;
+    margin-inline: auto;
+    margin-top: 16px;
 }
